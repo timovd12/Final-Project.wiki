@@ -11,3 +11,5 @@ smart healthcare starts with a vision for the future – one that integrates the
 ### Integrating healthcare technology ###
 Every healthcare campus has its own requirements, specialized applications, and philosophies for creating environments where patients can heal faster, providers can practice medicine with joy, and facilities operate efficiently and sustainably. Our comprehensive portfolio of smart healthcare solutions can create the right solution for every room on your campus.
 
+_Written by Hanadi Alzaidi_
+
