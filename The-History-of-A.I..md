@@ -22,6 +22,6 @@ But, due to limited computing power and other issues, not a lot of progress was 
 
 
 
-
-
+Written by 
+Timothé Van Damme
 
